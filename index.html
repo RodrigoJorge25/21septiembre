@@ -1,0 +1,147 @@
+<html>
+
+<head>
+    <title>happy anniversary devil and devilqueen.</title>
+    <style type="text/css">
+        body {
+
+            height: 100%;
+            margin: 0;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+        .card {
+            color: #ffffff;
+            position: relative;
+            width: 400px;
+            height: 600px;
+            border: 10px solid #000000;
+            margin: 60px auto 0 auto;
+            box-shadow: inset 10px 0px 15px 0px rgba(0, 0, 0, 0.1);
+            background-image: linear-gradient(to bottom, rgba(0,0,0,0.8), rgba(86,25,40,0.7)), url("fond.jpeg");
+            background-position: center;
+            /* Center the image */
+            background-repeat: no-repeat;
+            /* Do not repeat the image */
+            background-size: cover;
+            background-color: #3b3d3b;
+        }
+
+        .card .text-container {
+            width: 70%;
+            height: 70%;
+            margin: auto;
+        }
+
+        .strikethrough {
+            text-decoration: line-through;
+        }
+
+        .card .text-container #head {
+            font-family: 'Nobile', sans-serif;
+            font-size: 1.5em;
+            margin: 60px auto 60px auto;
+        }
+
+        .card p {
+            font-size: 1.1em;
+            line-height: 1.4;
+            font-family: 'Nobile';
+            color: #ffffff;
+            font-style: italic;
+            text-align: center;
+            margin: 30px auto 0px auto;
+        }
+
+        .card .front {
+            position: absolute;
+            width: 110%;
+            height: 100%;
+            margin: -10px 0px 0px -10px;
+            border: 10px solid #000000;
+            backface-visibility: hidden;
+            background-color: #561928;
+            /* background-image: url($cover-image);
+     */
+            background-size: contain;
+            transform-style: preserve-3d;
+            transform-origin: 0% 50%;
+            transform: perspective(800px) rotateY(0deg);
+            transition: all 0.8s ease-in-out;
+        }
+
+        .card:hover .front {
+            transform: perspective(800px) rotateY(-170deg);
+            background-color: #000000;
+        }
+
+        .card:hover .back {
+            transform: perspective(800px) rotateY(-170deg);
+            box-shadow: 7px 0px 5px 0px rgba(0, 0, 0, 0.3), inset 2px 0px 15px 0px rgba(0, 0, 0, 0.1);
+            background-color: #000000;
+        }
+
+        .card .back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border: 10px solid #561928;
+            margin: -10px 0px 0px -10px;
+            backface-visibility: visible;
+            filter: drop-shadow(2px 2px 4px rgba(0, 0, 0, .5)); 
+            transform-style: preserve-3d;
+            transform-origin: 0% 50%;
+            transform: perspective(800px) rotateY(0deg);
+            transition: all 0.8s ease-in-out;
+            background-color: #000000;
+            box-shadow: 0px 0px 0px 0px rgba(0, 0, 0, 0.1);
+        }
+
+        .imgset {
+            position: relative;
+            z-index: 1;
+            margin-bottom: -215px;
+        }
+
+        .imgset img {
+            box-shadow: 0px 6px 11px 7px rgba(0, 0, 0, 0.22);
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <div class="card">
+        <div class="back"></div>
+        <div class="front">
+            <div class="imgset">
+                <img width="100%" src="front.jpeg">
+                <p style="font-size:200%; color:white">Feliz 21 de septiembre mi amor</p>
+            </div>
+        </div>
+        <div class="text-container">
+            <p id="head"></p>
+            <center>
+                <h1>Amor mio de mi vida</h1>
+            </center>💐 Rominita  hermosa preciosa bella 💐<p></p><b>
+                <h5>Feliz 21 de septiembre amorcito de mi vida, gracias gracias gracias por llegar a mi vida, eres una bendicion no se que hice para merecerte pero me hace uy feliz para tenerte aqui</h5>
+            </b>
+            <p> I need you<br>
+                Please take me into your arms<br>
+                When love and death embrace
+            </p>
+            <p>Feliz dia amor gracias por existir!</p>
+     
+            <p>
+                <font size="6%">Que lo nuestro dure hasta viejitos mwah♥️</font>
+            </p>
+
+        </div>
+    </div>
+
+</body>
+
+</html>
